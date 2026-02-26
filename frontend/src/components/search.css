@@ -1,0 +1,77 @@
+.place{
+    font-size: 15px;
+    font-weight: 600;
+}
+.current{
+    font-size: 15px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background-color: rgba(202, 199, 199, 0.714);
+    width: 25px;
+    height: 25px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.panel{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+.bottom{
+    width: 100%;
+}
+.confirm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+    width: 40%;
+    color: white;
+    background-color: red;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-bottom: 10px;
+
+}
+.confirm:active{
+    scale:.98
+}
+.parts{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0px 0px 2px gray;
+    border-radius: 7px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.h3{
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+.h4{
+    margin: 0px;
+    font-size: 17px;
+}
+.ride{
+    position: fixed;;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 40px;
+    right: 40px;
+    font-size:25px ;
+    color: black;
+    background-color: #fff;
+}
